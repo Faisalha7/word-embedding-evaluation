@@ -1,0 +1,17 @@
+model,section,method,questions,top1_correct,top5_correct,top1_pct,top5_pct
+Word2Vec 300d,Semantic,Analogy,10,8,9,80.0,90.0
+Word2Vec 300d,Semantic,Baseline,10,0,4,0.0,40.0
+Word2Vec 300d,Syntactic,Analogy,10,6,7,60.0,70.0
+Word2Vec 300d,Syntactic,Baseline,10,6,6,60.0,60.0
+GloVe 300d,Semantic,Analogy,10,8,9,80.0,90.0
+GloVe 300d,Semantic,Baseline,10,0,3,0.0,30.0
+GloVe 300d,Syntactic,Analogy,10,9,9,90.0,90.0
+GloVe 300d,Syntactic,Baseline,10,8,8,80.0,80.0
+fastText 300d,Semantic,Analogy,10,9,9,90.0,90.0
+fastText 300d,Semantic,Baseline,10,0,6,0.0,60.0
+fastText 300d,Syntactic,Analogy,10,7,8,70.0,80.0
+fastText 300d,Syntactic,Baseline,10,4,6,40.0,60.0
+GloVe 50d,Semantic,Analogy,10,8,8,80.0,80.0
+GloVe 50d,Syntactic,Analogy,10,5,8,50.0,80.0
+GloVe 100d,Semantic,Analogy,10,8,9,80.0,90.0
+GloVe 100d,Syntactic,Analogy,10,8,8,80.0,80.0
